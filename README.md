@@ -7,7 +7,7 @@
 **Master's Student in Information Systems & Artificial Intelligence (SIIA)**  
 🇲🇦 Morocco · **Open to PFE / AI Internship Opportunities**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://yahya.ink/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://bouchak.xyz/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/yahyabouchak)
 [![Email](https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:mr.bouchakyahya@gmail.com)
 
@@ -41,116 +41,57 @@ I am especially interested in teams working on **LLM applications, intelligent a
 
 ## Featured Projects
 
-These are the projects that best represent my current engineering direction.
+These six public repositories best represent my current engineering profile across Agentic AI, Generative AI, Machine Learning and Data Engineering.
 
-### 1. AgentOS — Local-First AI Agent Platform
+### 1. Commercial AI Agent — Business Workflow Automation
 
-**AI Agents · MCP · LLMs · FastAPI · React · TypeScript · Ollama · Qwen · Docker**
+**Python · Flask · LangGraph · MCP · React · PostgreSQL**
 
-A modular AI agent platform that converts user requests into planned actions, discovers and executes tools through MCP, and produces grounded responses.
+A conversational business assistant for managing clients and quotes, generating documents and coordinating business workflows. It combines agent orchestration and MCP tools, with human approval for sensitive actions.
 
-**Architecture**
+→ **[Repository](https://github.com/Bouchask/Commercial_AI_Agent)** · **[Live demo](https://agent.yahya.ink)**
 
-```text
-User Request
-     ↓
-Prompt Preparation
-     ↓
-Planner
-     ↓
-MCP Client + Tool Registry
-     ↓
-Tools / Services
-     ↓
-Orchestrator
-     ↓
-Local LLM
-     ↓
-Grounded Response
-```
+### 2. AgentOS — Local-First AI Agent Platform
 
-**Engineering highlights:** asynchronous orchestration, dependency injection, typed Pydantic contracts, MCP discovery/execution, local LLM routing, conversation memory, PDF processing, guarded filesystem access, FastAPI APIs, React dashboard, automated tests and Docker deployment.
+**Python · FastAPI · MCP · Ollama · Qwen · React · TypeScript**
 
-→ **[AgentOS](https://github.com/Bouchask/AgentOS)**
+A modular agent platform that plans user requests, discovers and executes tools through MCP, and returns grounded responses. Includes asynchronous orchestration, typed contracts, local model routing, conversation memory and automated tests.
 
----
+→ **[Repository](https://github.com/Bouchask/AgentOS)**
 
-### 2. GenAI Podcast Pipeline — Multimodal Content Generation
+### 3. News Intelligence — Big Data & ML Pipeline
 
-**Qwen · Ollama · Kokoro TTS · SDXL · SadTalker · OpenCV · MoviePy · FFmpeg**
+**Python · PySpark · Spark MLlib · Kafka · Django REST · React · Celery**
 
-An end-to-end local Generative AI pipeline that transforms a topic into an animated multi-speaker video podcast.
+A news intelligence application combining corpus exploration, distributed Spark processing, text classification, topic modelling and Kafka-based event processing.
 
-```text
-Topic
-  ↓
-LLM Script Generation
-  ↓
-Multi-Speaker TTS
-  ↓
-AI Avatar Generation
-  ↓
-Lip-Sync / Animation
-  ↓
-Video Montage
-  ↓
-Subtitles + Final Video
-```
+→ **[Repository](https://github.com/Bouchask/news-intelligence)**
 
-The project demonstrates multimodal orchestration, local inference, model lifecycle management, video automation and resource-aware rendering.
+### 4. Mega Data — BBC News Classification
 
-→ **[gen-ai](https://github.com/Bouchask/gen-ai)**
+**Python · TF-IDF · Naive Bayes · scikit-learn · Django · React**
+
+A text classification project trained on a five-category BBC news dataset. The repository reports **97.19% accuracy** and **97.09% macro F1** on its held-out test set.
+
+→ **[Repository](https://github.com/Bouchask/mega-data)**
+
+### 5. GenAI Podcast Pipeline — Multimodal Content Generation
+
+**Qwen · Ollama · Kokoro TTS · SDXL · SadTalker · OpenCV · FFmpeg**
+
+An end-to-end local pipeline that generates a multi-speaker podcast video from a topic, combining script generation, text-to-speech, avatar generation, lip-sync animation and video montage.
+
+→ **[Repository](https://github.com/Bouchask/gen-ai)**
+
+### 6. SIAM Stage — AI-Assisted Security Monitoring
+
+**Wazuh · Apache Kafka · Ollama · FastAPI · Python**
+
+A security monitoring project that streams Wazuh alerts through Kafka and uses a local LLM to support alert analysis and classification, with an API and dashboard.
+
+→ **[Repository](https://github.com/Bouchask/siam-stage)**
 
 ---
-
-### 3. Hybrid Network Intrusion Detection — Deep Learning
-
-**PyTorch · Autoencoder · Neural Networks · NSL-KDD · scikit-learn**
-
-A Deep Learning project combining representation learning and supervised classification for network intrusion detection.
-
-The architecture uses a shared encoder with reconstruction and classification heads, multi-task learning, AdamW, gradient clipping, early stopping and F1-based threshold selection.
-
-**Reported evaluation:** Precision **99.70%** · Recall **99.15%** · F1-score **99.42%**
-
-→ **[project-dl](https://github.com/Bouchask/project-dl)**
-
----
-
-### 4. AI Security / SIEM — Real-Time LLM Processing
-
-**Wazuh · Apache Kafka · Ollama · LLMs · Flask · REST APIs**
-
-A security-focused AI system exploring real-time security event processing, Kafka streaming and local LLM-based analysis of Wazuh alerts.
-
-The project demonstrates how LLMs can be integrated into operational pipelines instead of being used only as standalone chat interfaces.
-
-→ **[siam-stage](https://github.com/Bouchask/siam-stage)**
-
----
-
-### 5. Computer Vision Attendance System
-
-**YOLO · Face Recognition · ArcFace · FAISS · Flask · REST API**
-
-An applied Computer Vision system combining face detection, face embeddings and vector similarity search behind a backend API for automated attendance workflows.
-
-→ **[Portail_IA](https://github.com/Bouchask/Portail_IA)**
-
----
-
-### 6. Mathematical Clustering Analysis
-
-**Python · scikit-learn · K-Means · GMM · PCA · Statistics**
-
-A Master-level unsupervised learning project focused on principled selection of the number of clusters using multiple geometric, statistical and probabilistic criteria.
-
-The work combines **Silhouette, Calinski-Harabasz, Davies-Bouldin, BIC and consensus-based model selection**, with PCA used separately for visualization.
-
-→ **[clustring](https://github.com/Bouchask/clustring)**
-
----
-
 ## Technical Profile
 
 ### AI / Machine Learning
@@ -243,6 +184,6 @@ If your team is building practical AI systems, LLM applications, intelligent aut
 
 **AI · GenAI · LLMs · Agents · Machine Learning · Applied AI**
 
-[LinkedIn](https://linkedin.com/in/yahyabouchak) · [Portfolio](https://bouchak-yahya.vercel.app/) · [Email](mailto:mr.bouchakyahya@gmail.com)
+[LinkedIn](https://linkedin.com/in/yahyabouchak) · [Portfolio](https://bouchak.xyz/) · [Email](mailto:mr.bouchakyahya@gmail.com)
 
 </div>
