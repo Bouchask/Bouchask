@@ -13,11 +13,13 @@ I build AI applications that connect models with tools, data, APIs and user inte
 | Project | What it demonstrates | Engineering stack |
 | --- | --- | --- |
 | [**Commercial AI Agent**](https://github.com/Bouchask/Commercial_AI_Agent) · [Demo](https://agent.yahya.ink) | Conversational business workflows for quotes, clients and documents, with human approval for sensitive actions. | LangGraph, MCP, Flask, React, PostgreSQL |
-| [**AgentOS**](https://github.com/Bouchask/AgentOS) | Local-first agent orchestration: planning, tool discovery, execution and grounded responses. Built-in offline tools provide a reproducible development environment. | FastAPI, Ollama, Qwen, MCP, React, TypeScript, pytest |
+| [**AgentOS**](https://github.com/Bouchask/AgentOS) | Local-first agent orchestration: planning, tool discovery, execution and grounded responses. Built-in offline tools provide a reproducible development environment. | FastAPI, Ollama, MCP, React, TypeScript, pytest |
 | [**News Intelligence**](https://github.com/Bouchask/news-intelligence) | Distributed text processing, model training and registry, and Kafka event-processing architecture. | PySpark, MLlib, Kafka, Django REST, Celery, Redis |
 | [**Multimodal GenAI Podcast**](https://github.com/Bouchask/gen-ai) | From script generation to synthetic speech, image generation, animation and video montage. | Qwen, Kokoro TTS, SDXL, SadTalker, OpenCV, FFmpeg |
-| [**BBC News Classification**](https://github.com/Bouchask/mega-data) | Supervised NLP classification; repository-reported test accuracy of 97.19% and macro F1 of 97.09%. | TF-IDF, Naive Bayes, scikit-learn, Django |
-| [**CNN from Scratch**](https://github.com/Bouchask/cnn_fromscratch) | Neural-network implementation and training experiments to understand deep learning foundations. | Python, computer vision, deep learning |
+| [**Hybrid Intrusion Detection**](https://github.com/Bouchask/project-dl) | Shared encoder, autoencoder and binary classifier on NSL-KDD; documented experimental evaluation and limitations. | PyTorch, scikit-learn, NumPy |
+| [**NLP Sentiment Analysis**](https://github.com/Bouchask/nlp_sentiment_project) | DistilRoBERTa fine-tuning pipeline, comment preprocessing, evaluation and a Streamlit interface. | Transformers, NLP, PyTorch, Streamlit |
+
+Additional projects: [CNN from Scratch](https://github.com/Bouchask/cnn_fromscratch) · [BBC News Classification](https://github.com/Bouchask/mega-data) · [YOLO Object Tracking](https://github.com/Bouchask/yolo26-review).
 
 ## Experience
 
