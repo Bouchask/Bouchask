@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" role="img" aria-labelledby="title desc"><title id="title">Yahya Bouchak — AI Engineer / Generative AI</title><desc id="desc">Dark terminal style with Yahya’s ASCII portrait, AI engineering focus, practical technologies and February 2027 PFE availability.</desc>
+ <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}.sans{font-family:Arial,Helvetica,sans-serif}.pulse{animation:pulse 3.2s ease-in-out infinite}.blink{animation:blink 1.15s steps(1) infinite}.scan{animation:scan 5.5s ease-in-out infinite}.stream{stroke-dasharray:5 18;animation:stream 2.5s linear infinite}.flow{animation:flow 4s linear infinite}.breathe{animation:pulse 5s ease-in-out infinite}
+ @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes scan{0%,100%{transform:translateY(0);opacity:0}12%{opacity:.8}88%{transform:translateY(240px);opacity:.55}95%{transform:translateY(240px);opacity:0}}@keyframes stream{to{stroke-dashoffset:-46}}@keyframes flow{0%{transform:translateX(0);opacity:0}10%,90%{opacity:1}100%{transform:translateX(740px);opacity:0}}
+ @media(prefers-reduced-motion:reduce){.pulse,.blink,.scan,.stream,.flow,.breathe{animation:none}.scan,.flow{opacity:0}}</style>
+ <defs><pattern id="mesh" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#26382b" stroke-width=".5" opacity=".6"/></pattern><radialGradient id="glow"><stop offset="0" stop-color="#2d471c" stop-opacity=".6"/><stop offset="1" stop-color="#080b0a" stop-opacity="0"/></radialGradient><linearGradient id="scan-glow"><stop stop-color="#bafa55" stop-opacity="0"/><stop offset=".5" stop-color="#bafa55" stop-opacity=".85"/><stop offset="1" stop-color="#bafa55" stop-opacity="0"/></linearGradient></defs>
+<rect x="0" y="0" width="880" height="450" rx="12" fill="#080b0a" stroke="#293c2e" />
+<ellipse cx="120" cy="140" rx="350" ry="255" fill="url(#glow)" opacity=".65"/>
+<rect x="16" y="14" width="848" height="420" rx="10" fill="url(#mesh)" opacity=".42"/>
+<rect x="18" y="17" width="844" height="42" rx="6" fill="#0e1411" stroke="#293c2e" />
+<circle cx="36" cy="38" r="4" fill="#e16f5b" />
+<circle cx="49" cy="38" r="4" fill="#e5b75b" />
+<circle cx="62" cy="38" r="4" fill="#bafa55" />
+<text x="80" y="42" font-size="12" fill="#a3b2a3" letter-spacing=".3">bouchask@github : ~/portfolio</text>
+<text x="844" y="42" font-size="11" fill="#bafa55" text-anchor="end" letter-spacing="1.2" font-weight="700">AI ENGINEERING</text>
+<rect x="18" y="70" width="276" height="296" rx="9" fill="#0e1411" stroke="#293c2e" />
+<text x="31" y="91" font-size="11" fill="#728676" letter-spacing="1.7" font-weight="700">ASCII / IDENTITY</text>
+<rect x="30" y="100" width="252" height="248" rx="6" fill="#090e0a" stroke="#263b2a"/>
+<rect x="31" y="101" width="250" height="246" fill="url(#mesh)" opacity=".38"/>
+<text x="31" y="106" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                                                                                              </text>
+<text x="31" y="111.14" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                                   :,,,  ,,,.     .,,,  ,,,                                   </text>
+<text x="31" y="116.28" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                             ,.. ..,.,,,,,..      .....,,.,... ..                             </text>
+<text x="31" y="121.42" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                         ....,,,.......   .:;sXXX;,..,, ,.....,,,,...                         </text>
+<text x="31" y="126.56" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                      ..,,,........   ,rA3H#@@@@@@SGM55X   ........,,,,.                      </text>
+<text x="31" y="131.7" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                    ,,,........   ,i2MS@@@@@@@@@@@@@@@##hr;,  .........,,,.                   </text>
+<text x="31" y="136.84" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                 ,,,......... .r23G@@@@@@@@@@@@@@@@@@@@@@@#GhA:............,,                 </text>
+<text x="31" y="141.98" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">               ,,...........:rh@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@h. ,...........,,               </text>
+<text x="31" y="147.12" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">             :,............:3S@@@@@@@##SHMMMMHGSSS##@@@@@@@@@@@M; ,.............,             </text>
+<text x="31" y="152.26" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">           :,..............iH#@@@#GM322AAAAAAA22255hh35hMS@@@@@@H;................:           </text>
+<text x="31" y="157.4" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">          :................5@@@#M3522AAAAAAAAAXXXXXXXXXAA25MS@@@@M.................,          </text>
+<text x="31" y="162.54" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">        ;,................ 5@@G355522AAAAAAXXXXXXXXXXAAAAAAA2hS@@#;..................,        </text>
+<text x="31" y="167.68" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">       :.................. 3@#h552222AAAAAXXXXXXXXXXXXAAAA222A3#@@i ..................,       </text>
+<text x="31" y="172.82" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">      :.................., 3@G355222AAAAXXXXXXXXXXXXXXXAAAAA225H@H,.....................      </text>
+<text x="31" y="177.95999999999998" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">     :.................... A#M5522AAAXXXXXXXXXXXXXXXXsXXXXAAA223#2 ......................     </text>
+<text x="31" y="183.1" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">    :..................... ;G3555333hhh335AAAAAAAA253hHHHHMMh222Hs ,......................    </text>
+<text x="31" y="188.24" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">    .......................,335hGSS###@###Gh52A2hMGS##SGGHMMMh32h: ......................     </text>
+<text x="31" y="193.38" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">   , ...................... s33MMhh3353hMHGM5AAA3MHMh35222255552A,:,.......................   </text>
+<text x="31" y="198.51999999999998" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">    ......................sXX5333MMhMGGGHHHM2XXX2MMGHGSGHhhh3522A23s ......................   </text>
+<text x="31" y="203.66" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">  ,......................:335555hHSHH##GMHH3AXXXA3MHMH##HHGM352222hr .......................  </text>
+<text x="31" y="208.8" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">  .......................,A52522553333hhhh352XXXA253h33335222222222:.......................   </text>
+<text x="31" y="213.94" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">  ....................... i25522AAAA22222552AAXXAA222222AAAAXAA255X........................   </text>
+<text x="31" y="219.07999999999998" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600"> .......................,.:2552AAXXXXAAA252AXXXXXX22AAAAXXXXXAA252r.......................... </text>
+<text x="31" y="224.22" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600"> .......................,.:A5322AXXXXXAA553h222233252AXXXssXXAA222s.,........................ </text>
+<text x="31" y="229.35999999999999" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600"> :......................,.:X2552AXXXXXAA25hM3335hh52AAAXXXXXXA222Ai........................., </text>
+<text x="31" y="234.5" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">  .........................::A52AAAAAXAAA23HH35hMh5AAXXXXXXXAA22;,.........................   </text>
+<text x="31" y="239.64" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">  ,......................... i522AAA25hhhMHHH35hMHHMMhh32AAAAA2X..,.,,,.....................  </text>
+<text x="31" y="244.78" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">  ;..........................,A5222AhSSSHHHMhhhhhMMMHG#SM2A2222;.,,,,,,.....................  </text>
+<text x="31" y="249.92" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">   ,......................... i5552253hMHHMMMhMhhMMMMh3352A225X..,,,,,,....................   </text>
+<text x="31" y="255.06" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">   ;..........................,5355222223h33555555352AAA222222:.,.,,,,,,,,,...............,   </text>
+<text x="31" y="260.2" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">    :........................,,233555525533hhMMhh33222AA225532:.,.,,,,,,,,,...............    </text>
+<text x="31" y="265.34000000000003" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">    :: ......,............... ,53hh3352225525552222AAA22553332, ,..,,.,,,,,..............;    </text>
+<text x="31" y="270.48" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">     ::..................,,. rs533hhh3352255222222222253hh3352rr .,,,.,,.,,,,........,..;     </text>
+<text x="31" y="275.62" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">      ::............,,,,.  ,5G;5333hhhhh3333333333333hhhhh3552;H5,  ,,,,,,,,,,,,,,....,;      </text>
+<text x="31" y="280.76" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">       ,:,.....,,,,.    ,r5G@3,i5333hhhhhhhh33333hhhhhhhh3555s.5@G5r.   ..,,,,,,,,,..,;       </text>
+<text x="31" y="285.9" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">        .:,....    :iX5hG#@@@5::;X5333hhhhhhhhhhhhhhhhh35552i:,A@@@#H32s;,   .,,,,..::        </text>
+<text x="31" y="291.03999999999996" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">          ,:,..;X5MS@@@@@@@@@M:::,;X25333hhhhMMMMMhhh33552r:,:,3@@#@@@@@#Gh2s;.  .::          </text>
+<text x="31" y="296.17999999999995" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">            ,2S@@@@@@@@@@@@@@@s,::,,:rA5333333333333335Ar,.,:,iS@@@@@@@@@@@@@#HMA:.           </text>
+<text x="31" y="301.32" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">             ,2S@@@@@@@@@@@@@@h::::,,.,iX255555555335X;..,,,:,5@@@@@@@@@@@@@@@@Hr             </text>
+<text x="31" y="306.46" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">               .sM@@@@@@@@@@@@#s:::,,,,.,:iXA22222Ar:..,,,,::iG@@@@@@@@@@@@@#3;               </text>
+<text x="31" y="311.6" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                 ,;2G@@@@@@@@@@5::::,,,. .;A333335s,  ,,,,,::A@@@@@@@@@@@#MX,                 </text>
+<text x="31" y="316.74" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                   r,;2H@@@@@@@h;:,,,,.;2H#@@@@@@@#Shs,.,,,::3@@@@@@@@ShX:;                   </text>
+<text x="31" y="321.88" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                      s;;s3G#@@#s::,,:XM@@@@@@####@@@MAi,,,,iG@@@@SM2r:i                      </text>
+<text x="31" y="327.02" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                         5s;;rA3X:::isXsrM@@@@@@@@@HArrss;::sHM5Xi;iX                         </text>
+<text x="31" y="332.15999999999997" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                             h2sri::,,,..:AHSSGGSS5;:,.,:,,:;isA5                             </text>
+<text x="31" y="337.29999999999995" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                                   HM35AAXsrrrrrrrirXXA23hM                                   </text>
+<text x="31" y="342.44" font-size="4.72" fill="#bafa55" xml:space="preserve" textLength="250" lengthAdjust="spacingAndGlyphs" font-weight="600">                                                                                              </text>
+<path d="M32 104H280" stroke="url(#scan-glow)" stroke-width="2" class="scan"/>
+<path d="M31 116V102H45M267 102H281V116M31 331V345H45M267 345H281V331" stroke="#bafa55" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="31" y="358" font-size="10" fill="#728676" letter-spacing="1">YAHYA BOUCHAK  /  MA</text>
+<rect x="306" y="70" width="556" height="296" rx="9" fill="#0e1411" stroke="#293c2e" />
+<circle cx="325" cy="92" r="4" fill="#bafa55" class="pulse"/>
+<text x="337" y="96" font-size="11" fill="#bafa55" letter-spacing="1.3" font-weight="700">OPEN TO INTERNSHIP</text>
+<text x="847" y="95" font-size="11" fill="#a3b2a3" text-anchor="end">FEB 2027</text>
+<text x="322" y="143" font-size="37" fill="#eef5e9" class="sans" font-weight="700" letter-spacing="-1.3">Yahya Bouchak</text>
+<text x="324" y="172" font-size="19" fill="#bafa55" class="sans" font-weight="700">AI Engineering &amp; Generative AI</text>
+<text x="324" y="198" font-size="14" fill="#a3b2a3" >Master's student in Information Systems &amp; AI</text>
+<path d="M324 213H844" stroke="#293c2e" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="324" y="235" font-size="13" fill="#bafa55" font-weight="700">$ build intelligent systems</text>
+<text x="324" y="256" font-size="13" fill="#eef5e9" >LLM agents · tool calling · local inference</text>
+<text x="324" y="276" font-size="13" fill="#eef5e9" >Applied ML · APIs · reliable integration</text>
+<rect x="324" y="288" width="61.900000000000006" height="25" rx="5" fill="#1b2d1c" stroke="#293c2e" />
+<text x="335" y="304.5" font-size="11" fill="#bafa55" font-weight="600">Python</text>
+<rect x="392.9" y="288" width="81.85" height="25" rx="5" fill="#1b2d1c" stroke="#293c2e" />
+<text x="403.9" y="304.5" font-size="11" fill="#bafa55" font-weight="600">LangGraph</text>
+<rect x="481.75" y="288" width="41.95" height="25" rx="5" fill="#1b2d1c" stroke="#293c2e" />
+<text x="492.75" y="304.5" font-size="11" fill="#bafa55" font-weight="600">MCP</text>
+<rect x="530.7" y="288" width="61.900000000000006" height="25" rx="5" fill="#1b2d1c" stroke="#293c2e" />
+<text x="541.7" y="304.5" font-size="11" fill="#bafa55" font-weight="600">Ollama</text>
+<rect x="324" y="319" width="68.55000000000001" height="25" rx="5" fill="#1b2d1c" stroke="#293c2e" />
+<text x="335" y="335.5" font-size="11" fill="#bafa55" font-weight="600">FastAPI</text>
+<rect x="399.55" y="319" width="88.5" height="25" rx="5" fill="#1b2d1c" stroke="#293c2e" />
+<text x="410.55" y="335.5" font-size="11" fill="#bafa55" font-weight="600">JavaScript</text>
+<rect x="495.05" y="319" width="88.5" height="25" rx="5" fill="#1b2d1c" stroke="#293c2e" />
+<text x="506.05" y="335.5" font-size="11" fill="#bafa55" font-weight="600">React (JS)</text>
+<rect x="590.55" y="319" width="88.5" height="25" rx="5" fill="#1b2d1c" stroke="#293c2e" />
+<text x="601.55" y="335.5" font-size="11" fill="#bafa55" font-weight="600">PostgreSQL</text>
+<rect x="839" y="225" width="6" height="14" fill="#bafa55" class="blink"/>
+<rect x="18" y="378" width="844" height="54" rx="7" fill="#0e1411" stroke="#293c2e" />
+<text x="32" y="398" font-size="11" fill="#728676" letter-spacing="1.7" font-weight="700">AGENT FLOW</text>
+<text x="846" y="399" font-size="10" fill="#728676" text-anchor="end" letter-spacing=".8">PLAN · EXECUTE · VALIDATE</text>
+<rect x="32" y="405" width="145" height="18" rx="3" fill="#1b2d1c" stroke="#293c2e" />
+<text x="104.5" y="418" font-size="10" fill="#a3b2a3" text-anchor="middle" font-weight="700">INPUT</text>
+<path d="M177 414H197" stroke="#bafa55" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" class="stream"/>
+<rect x="197" y="405" width="145" height="18" rx="3" fill="#1b2d1c" stroke="#293c2e" />
+<text x="269.5" y="418" font-size="10" fill="#a3b2a3" text-anchor="middle" font-weight="700">PLAN</text>
+<path d="M342 414H362" stroke="#bafa55" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" class="stream"/>
+<rect x="362" y="405" width="145" height="18" rx="3" fill="#1b2d1c" stroke="#293c2e" />
+<text x="434.5" y="418" font-size="10" fill="#bafa55" text-anchor="middle" font-weight="700">TOOLS</text>
+<path d="M507 414H527" stroke="#bafa55" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" class="stream"/>
+<rect x="527" y="405" width="145" height="18" rx="3" fill="#1b2d1c" stroke="#293c2e" />
+<text x="599.5" y="418" font-size="10" fill="#a3b2a3" text-anchor="middle" font-weight="700">APPROVAL</text>
+<path d="M672 414H692" stroke="#bafa55" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" class="stream"/>
+<rect x="692" y="405" width="145" height="18" rx="3" fill="#1b2d1c" stroke="#293c2e" />
+<text x="764.5" y="418" font-size="10" fill="#a3b2a3" text-anchor="middle" font-weight="700">RESPONSE</text>
+</svg>
