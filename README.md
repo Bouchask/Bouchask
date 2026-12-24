@@ -1,12 +1,22 @@
-# Hi, I'm Yahya Bouchak
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bouchask/Bouchask/main/assets/profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bouchask/Bouchask/main/assets/profile-light.svg">
+  <img alt="Yahya Bouchak — AI Engineering and Generative AI. ASCII portrait, Python, LangGraph, MCP, Ollama, JavaScript and React. Seeking a PFE internship starting February 2027." src="https://raw.githubusercontent.com/Bouchask/Bouchask/main/assets/profile-dark.svg" width="100%">
+</picture>
 
-**AI Engineering & Generative AI | Master's student (SIIA)**
+<div align="center">
 
-🎯 Seeking a **final-year internship (PFE) starting February 2027** — AI Engineering, GenAI or Applied ML. Based in Morocco; mobile to Casablanca and open to international opportunities.
+**AI Engineering &amp; Generative AI · Master's student (SIIA)**
 
 [Portfolio](https://yahya.ink) · [LinkedIn](https://www.linkedin.com/in/yahyabouchak/) · [Email](mailto:mr.bouchakyahya@gmail.com)
 
-I build AI applications that connect models with tools, data, APIs and user interfaces. My interests include agent orchestration, local LLM inference, applied machine learning, and reliable end-to-end software.
+**Seeking a final-year AI / GenAI / Applied ML internship · February 2027**
+
+</div>
+
+I build AI applications that connect language models, tools, APIs, data and user interfaces. My focus is agent orchestration, local LLM inference, applied machine learning and reliable software integration.
+
+---
 
 ## Selected AI projects
 
@@ -31,7 +41,7 @@ Additional projects: [CNN from Scratch](https://github.com/Bouchask/cnn_fromscra
 
 | Area | Technologies |
 | --- | --- |
-| AI & LLM engineering | Python, LangGraph, MCP, Ollama, Qwen, RAG, Hugging Face Transformers |
+| AI & LLM engineering | Python, LangGraph, MCP, Ollama, Qwen, Hugging Face Transformers; RAG exploration |
 | Machine learning & deep learning | PyTorch, TensorFlow/Keras, scikit-learn, NLP, OpenCV |
 | Backend & application engineering | FastAPI, Flask, Django REST, JavaScript, React (JavaScript), REST APIs |
 | Data engineering | SQL, PostgreSQL, MySQL, PySpark, Kafka, Pandas |
@@ -49,3 +59,7 @@ Additional projects: [CNN from Scratch](https://github.com/Bouchask/cnn_fromscra
 I'm looking for an engineering team where I can contribute to practical AI systems, learn from experienced engineers, and help take solutions from experimentation to evaluation and integration.
 
 **[Contact me on LinkedIn](https://www.linkedin.com/in/yahyabouchak/)** · **[Visit my portfolio](https://yahya.ink)**
+
+---
+
+<sub>Original ASCII portrait and terminal-inspired visuals, designed for this profile. Visual inspiration: [GitAscii by Igor Costa Braz](https://github.com/Igorcbraz/GitAscii).</sub>
