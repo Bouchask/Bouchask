@@ -13,7 +13,7 @@ I build AI applications that connect models with tools, data, APIs and user inte
 | Project | What it demonstrates | Engineering stack |
 | --- | --- | --- |
 | [**Commercial AI Agent**](https://github.com/Bouchask/Commercial_AI_Agent) · [Demo](https://agent.yahya.ink) | Conversational business workflows for quotes, clients and documents, with human approval for sensitive actions. | LangGraph, MCP, Flask, React, PostgreSQL |
-| [**AgentOS**](https://github.com/Bouchask/AgentOS) | Local-first agent orchestration: planning, tool discovery, execution and grounded responses. Built-in offline tools provide a reproducible development environment. | FastAPI, Ollama, MCP, React, TypeScript, pytest |
+| [**AgentOS**](https://github.com/Bouchask/AgentOS) | Local-first agent orchestration: planning, tool discovery, execution and grounded responses. Built-in offline tools provide a reproducible development environment. | FastAPI, Ollama, MCP, React, pytest |
 | [**News Intelligence**](https://github.com/Bouchask/news-intelligence) | Distributed text processing, model training and registry, and Kafka event-processing architecture. | PySpark, MLlib, Kafka, Django REST, Celery, Redis |
 | [**Multimodal GenAI Podcast**](https://github.com/Bouchask/gen-ai) | From script generation to synthetic speech, image generation, animation and video montage. | Qwen, Kokoro TTS, SDXL, SadTalker, OpenCV, FFmpeg |
 | [**Hybrid Intrusion Detection**](https://github.com/Bouchask/project-dl) | Shared encoder, autoencoder and binary classifier on NSL-KDD; documented experimental evaluation and limitations. | PyTorch, scikit-learn, NumPy |
@@ -33,7 +33,7 @@ Additional projects: [CNN from Scratch](https://github.com/Bouchask/cnn_fromscra
 | --- | --- |
 | AI & LLM engineering | Python, LangGraph, MCP, Ollama, Qwen, RAG, Hugging Face Transformers |
 | Machine learning & deep learning | PyTorch, TensorFlow/Keras, scikit-learn, NLP, OpenCV |
-| Backend & application engineering | FastAPI, Flask, Django REST, React, TypeScript, REST APIs |
+| Backend & application engineering | FastAPI, Flask, Django REST, JavaScript, React (JavaScript), REST APIs |
 | Data engineering | SQL, PostgreSQL, MySQL, PySpark, Kafka, Pandas |
 | Engineering practices | Git, Linux, Docker, pytest |
 
