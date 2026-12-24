@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" role="img" aria-labelledby="title desc"><title id="title">Experience and education</title><desc id="desc">SEOCOM Agency internship, OCP Phosboucraa internship, Digi Smile Lab project, current Master, Licence and BTS, and E-Health Hackathon distinction.</desc>
+ <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}.sans{font-family:Arial,Helvetica,sans-serif}.pulse{animation:pulse 3.2s ease-in-out infinite}.blink{animation:blink 1.15s steps(1) infinite}.scan{animation:scan 5.5s ease-in-out infinite}.stream{stroke-dasharray:5 18;animation:stream 2.5s linear infinite}.flow{animation:flow 4s linear infinite}.breathe{animation:pulse 5s ease-in-out infinite}
+ @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes scan{0%,100%{transform:translateY(0);opacity:0}12%{opacity:.8}88%{transform:translateY(240px);opacity:.55}95%{transform:translateY(240px);opacity:0}}@keyframes stream{to{stroke-dashoffset:-46}}@keyframes flow{0%{transform:translateX(0);opacity:0}10%,90%{opacity:1}100%{transform:translateX(740px);opacity:0}}
+ @media(prefers-reduced-motion:reduce){.pulse,.blink,.scan,.stream,.flow,.breathe{animation:none}.scan,.flow{opacity:0}}</style>
+ <defs><pattern id="mesh" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#26382b" stroke-width=".5" opacity=".6"/></pattern><radialGradient id="glow"><stop offset="0" stop-color="#2d471c" stop-opacity=".6"/><stop offset="1" stop-color="#080b0a" stop-opacity="0"/></radialGradient><linearGradient id="scan-glow"><stop stop-color="#bafa55" stop-opacity="0"/><stop offset=".5" stop-color="#bafa55" stop-opacity=".85"/><stop offset="1" stop-color="#bafa55" stop-opacity="0"/></linearGradient></defs>
+<rect x="0" y="0" width="880" height="330" rx="12" fill="#080b0a" stroke="#293c2e" />
+<text x="22" y="26" font-size="11" fill="#728676" letter-spacing="1.7" font-weight="700">CAREER / LEARNING</text>
+<text x="22" y="55" font-size="25" fill="#eef5e9" class="sans" font-weight="700" letter-spacing="-.4">Experience &amp; education</text>
+<path d="M22 68H858" stroke="#293c2e" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="22" y="79" width="407" height="229" rx="7" fill="#0e1411" stroke="#293c2e" />
+<rect x="441" y="79" width="417" height="229" rx="7" fill="#0e1411" stroke="#293c2e" />
+<text x="36" y="99" font-size="11" fill="#728676" letter-spacing="1.7" font-weight="700">PROFESSIONAL EXPERIENCE</text>
+<text x="455" y="99" font-size="11" fill="#728676" letter-spacing="1.7" font-weight="700">EDUCATION &amp; DISTINCTION</text>
+<path d="M42 116V280" stroke="#293c2e" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M461 116V280" stroke="#293c2e" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="42" cy="118" r="4" fill="#bafa55" class="pulse"/>
+<text x="55" y="122" font-size="15" fill="#eef5e9" class="sans" font-weight="700">SEOCOM Agency</text>
+<text x="55" y="139" font-size="11" fill="#a3b2a3" >AI integration &amp; software engineering</text>
+<text x="55" y="156" font-size="10" fill="#728676" >2-month internship · completed Oct 2026</text>
+<circle cx="42" cy="178" r="4" fill="#bafa55" />
+<text x="55" y="182" font-size="15" fill="#eef5e9" class="sans" font-weight="700">OCP Phosboucraa</text>
+<text x="55" y="199" font-size="11" fill="#a3b2a3" >Web development · medical appointments</text>
+<text x="55" y="216" font-size="10" fill="#728676" >2-month internship · Laravel / MySQL</text>
+<circle cx="42" cy="238" r="4" fill="#bafa55" />
+<text x="55" y="242" font-size="15" fill="#eef5e9" class="sans" font-weight="700">Digi Smile Lab</text>
+<text x="55" y="259" font-size="11" fill="#a3b2a3" >Dental lab management application</text>
+<text x="55" y="276" font-size="10" fill="#728676" >Freelance project · Flask / React Native</text>
+<circle cx="461" cy="118" r="3.8" fill="#bafa55" class="pulse"/>
+<text x="474" y="122" font-size="14" fill="#eef5e9" class="sans" font-weight="700">2025–present · Master Excellence SIIA</text>
+<text x="474" y="139" font-size="11" fill="#a3b2a3" >FPK · Université Sultan Moulay Slimane</text>
+<circle cx="461" cy="165" r="3.8" fill="#bafa55" />
+<text x="474" y="169" font-size="14" fill="#eef5e9" class="sans" font-weight="700">2024–2025 · Licence Excellence SIIA</text>
+<text x="474" y="186" font-size="11" fill="#a3b2a3" >Mention Bien</text>
+<circle cx="461" cy="212" r="3.8" fill="#bafa55" />
+<text x="474" y="216" font-size="14" fill="#eef5e9" class="sans" font-weight="700">2022–2024 · BTS DSI</text>
+<text x="474" y="233" font-size="11" fill="#a3b2a3" >Mention Très Bien</text>
+<circle cx="461" cy="259" r="3.8" fill="#bafa55" />
+<text x="474" y="263" font-size="14" fill="#eef5e9" class="sans" font-weight="700">E-Health Hackathon 2025</text>
+<text x="474" y="280" font-size="11" fill="#a3b2a3" >BabyHealth AI · finalist team</text>
+</svg>
