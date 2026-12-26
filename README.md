@@ -1,14 +1,18 @@
-<img src="https://raw.githubusercontent.com/Bouchask/Bouchask/main/assets/v3/hero.svg" alt="Yahya Bouchak — AI Engineering &amp; Generative AI. ASCII portrait, looking for PFE starting February 2027. Python, LangGraph, MCP, Ollama, FastAPI, JavaScript, React (JavaScript), PostgreSQL." width="100%">
+![Yahya Bouchak — AI engineering and generative AI](https://raw.githubusercontent.com/Bouchask/Bouchask/main/assets/v3/hero.svg)
 
-<div align="center">
+# Hi, I’m Yahya Bouchak
 
-[Portfolio](https://yahya.ink) · [LinkedIn](https://www.linkedin.com/in/yahyabouchak/) · [Email](mailto:mr.bouchakyahya@gmail.com)
+**AI & data engineering · Full-stack development · Morocco**
 
-**Seeking a final-year AI / GenAI / Applied ML internship · February 2027**
+[Portfolio](https://yahya.ink/) · [Recruiter profile](https://yahya.ink/recruiter/) · [CV ↗](https://yahya.ink/Yahya_Bouchak_CV_2026.pdf) · [LinkedIn](https://www.linkedin.com/in/yahyabouchak/) · [Email](mailto:mr.bouchakyahya@gmail.com)
 
-</div>
+I build applications that connect language models to tools people use at work. A question I keep coming back to is **when should an agent act, and when should it ask first?** In my commercial assistant, the agent can prepare a quotation, then pause for a person to approve the next step.
 
-I build AI applications that connect language models, tools, APIs, data and user interfaces, with a focus on agent orchestration, local inference and reliable software integration.
+> **Available from February 2027** for a 5–6 month final-year internship in AI engineering, generative AI or applied machine learning.
+
+## Professional profile
+
+I’m pursuing a master’s degree in Information Systems and Artificial Intelligence at Université Sultan Moulay Slimane in Khouribga. At SEOCOM Agency, I integrated and tested language model features and experimented with local inference. I also built software for medical scheduling and dental lab order tracking.
 
 ## Selected AI projects
 
@@ -82,7 +86,7 @@ Additional projects: [CNN from Scratch](https://github.com/Bouchask/cnn_fromscra
 
 ## Let's connect
 
-I'm looking for an engineering team where I can contribute to practical AI systems, learn from experienced engineers, and help take solutions from experimentation to evaluation and integration.
+If your team is working on agent orchestration, model evaluation or data pipelines, I’d love to hear what you’re building. [Email me](mailto:mr.bouchakyahya@gmail.com) or explore my [project case studies](https://yahya.ink/projects/).
 
 **[Contact me on LinkedIn](https://www.linkedin.com/in/yahyabouchak/)** · **[Visit my portfolio](https://yahya.ink)**
 
